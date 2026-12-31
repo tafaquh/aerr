@@ -154,7 +154,7 @@ jobs:
           cache-dependency-path: ${{ env.GO_SUM_FILES }}
 
       - name: golangci-lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           # Pinned explicitly: golangci-lint v2 is required to read this
           # repo's v2-schema .golangci.yml, and relying on the action's
